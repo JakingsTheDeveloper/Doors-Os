@@ -11,5 +11,5 @@ This is a packaged Scratch project.
 All original behavior is preserved.
 
 ## Credits
-Created by Jake
+Created by Jaiden
 
